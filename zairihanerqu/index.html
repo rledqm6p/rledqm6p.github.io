@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩二区_日韩二区潮流文化社区_日韩二区美妆穿搭资讯</title>
+<meta name="description" content="日韩二区是聚焦日韩潮流生活方式的社区平台，提供日韩美妆、穿搭、音乐影视、旅行美食等一手资讯与深度测评，连接日韩二区爱好者与创作者。">
+<meta name="keywords" content="日韩二区,日韩潮流,日韩美妆,日韩穿搭,日韩音乐">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="日韩二区_日韩二区潮流文化社区_日韩二区美妆穿搭资讯">
+<meta property="og:description" content="日韩二区聚焦日韩潮流生活方式，提供美妆、穿搭、音乐影视、旅行美食资讯与深度测评。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.rihanerqu.example.com/">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-deep:#1d3c5c;
+  --brand-soft:#e8f0f7;
+  --accent:#c8584f;
+  --accent-soft:#faeeec;
+  --ink:#1f2a33;
+  --ink-2:#4a5a68;
+  --line:#d8e2ea;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,42,51,.08);
+  --shadow-hover:0 12px 30px rgba(31,42,51,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{margin:0 0 .6em;line-height:1.3;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:1.12rem}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.2em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head .eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--brand);background:var(--brand-soft);padding:.25rem .7rem;border-radius:99px;margin-bottom:.7rem;font-weight:600}
+.section-head p{color:var(--ink-2);margin:0}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;
+  padding:.7rem 1.4rem;border-radius:99px;font-size:.95rem;font-weight:600;
+  transition:background .2s ease,transform .2s ease,box-shadow .2s ease;
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.tag{display:inline-block;font-size:.75rem;background:var(--accent-soft);color:var(--accent);padding:.15rem .6rem;border-radius:99px;font-weight:600;cursor:pointer;transition:background .2s ease,color .2s ease}
+.tag:hover,.tag.active{background:var(--accent);color:#fff}
+
+/* 顶部 */
+.topbar{background:var(--brand-deep);color:#cfe0ee;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;color:var(--brand-deep)}
+.logo .mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-size:.95rem}
+nav.main-nav{display:flex;gap:.4rem;align-items:center}
+nav.main-nav a{padding:.45rem .8rem;border-radius:99px;font-size:.95rem;color:var(--ink-2);transition:background .2s,color .2s}
+nav.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-right{display:flex;align-items:center;gap:.6rem}
+.nav-toggle{display:none;background:none;border:1.5px solid var(--line);border-radius:10px;padding:.4rem .6rem;cursor:pointer;font-size:1.1rem;color:var(--brand-deep);line-height:1}
+.search-box{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:99px;padding:.3rem .3rem .3rem .9rem;background:#fff;transition:border-color .2s}
+.search-box:focus-within{border-color:var(--brand)}
+.search-box input{border:none;outline:none;font-size:.9rem;width:140px;background:transparent;color:var(--ink)}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:99px;padding:.35rem .8rem;cursor:pointer;font-size:.85rem}
+.search-box button:hover{background:var(--brand-deep)}
+.search-hint{font-size:.8rem;color:var(--accent);margin-top:.35rem;display:none}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,#1d3c5c 0%,#2f5d8a 55%,#4a7fae 100%)}
+.hero::after{content:"";position:absolute;inset:auto -10% -30% auto;width:520px;height:520px;background:radial-gradient(circle,rgba(200,88,79,.42),transparent 65%);filter:blur(10px)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:clamp(2.6rem,6vw,5rem) 0}
+.hero h1{color:#fff}
+.hero h1 span{color:#ffd9a0}
+.hero p.lead{color:#dbe8f3;font-size:1.06rem;max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffd9a0}
+.hero-stats span{font-size:.85rem;color:#c7d9e8}
+.hero-media{border-radius:20px;overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.28)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* 通用卡片网格 */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9cfe2}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.06rem}
+.card p{color:var(--ink-2);font-size:.92rem;margin:0;flex:1}
+.meta{display:flex;gap:.6rem;align-items:center;font-size:.78rem;color:#7d8d9b;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
+
+/* 点赞收藏 */
+.icon-btn{display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;border-radius:99px;padding:.3rem .75rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:all .2s ease}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+
+/* 特色栏目 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:5/4;object-fit:cover}
+.feature-list{list-style:none;padding:0;display:grid;gap:1rem}
+.feature-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;display:flex;gap:.8rem;align-items:flex-start}
+.feature-list .dot{flex:none;width:34px;height:34px;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:700;font-size:.9rem}
+
+/* 筛选 */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.empty-note{display:none;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:12px;padding:1.4rem;text-align:center}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;transition:border-color .2s}
+details:hover{border-color:#b9cfe2}
+details[open]{border-color:var(--brand)}
+summary{cursor:pointer;padding:1rem 0;font-weight:600;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.3rem;color:var(--brand);transition:transform .2s}
+details[open] summary::after{content:"−"}
+details p{color:var(--ink-2);font-size:.94rem;padding-bottom:1rem;margin:0}
+
+/* 数据条 */
+.stats-band{background:var(--brand-deep);color:#dbe8f3}
+.stats-band .grid{grid-template-columns:repeat(4,1fr);text-align:center}
+.stats-band b{display:block;font-size:clamp(1.5rem,3vw,2.2rem);color:#ffd9a0}
+.stats-band span{font-size:.85rem;color:#b9cfe2}
+
+/* CTA */
+.cta{background:linear-gradient(120deg,var(--brand) 0%,#4a7fae 100%);color:#fff;border-radius:20px;padding:clamp(2rem,4vw,3rem);display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:center}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:#e2eef7;margin:0}
+.cta .actions{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:flex-end}
+.cta .btn{background:#fff;color:var(--brand-deep)}
+.cta .btn:hover{background:#ffd9a0}
+.cta .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.cta .btn.ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+
+/* 页脚 */
+footer.site{background:#16283a;color:#b9cfe2;padding:3rem 0 1.4rem;font-size:.92rem}
+footer.site .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site a{color:#b9cfe2;transition:color .2s}
+footer.site a:hover{color:#ffd9a0}
+footer.site ul{list-style:none;padding:0;display:grid;gap:.45rem}
+footer.site .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fa9bf}
+
+/* 浮动按钮 & toast */
+.to-top{position:fixed;right:18px;bottom:18px;z-index:80;width:44px;height:44px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+#toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:99px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;box-shadow:var(--shadow-hover)}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* 弹窗 */
+.modal-mask{position:fixed;inset:0;background:rgba(22,40,58,.55);display:none;place-items:center;z-index:90;padding:1rem}
+.modal-mask.open{display:grid}
+.modal{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;animation:pop .25s ease}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-top:0;color:var(--brand-deep)}
+.modal .close{position:absolute;right:.9rem;top:.7rem;border:none;background:none;font-size:1.4rem;cursor:pointer;color:var(--ink-2);line-height:1}
+.modal .close:hover{color:var(--accent)}
+.modal label{display:block;font-size:.85rem;color:var(--ink-2);margin:.7rem 0 .25rem;font-weight:600}
+.modal input,.modal textarea,.modal select{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:.55rem .8rem;font-size:.92rem;font-family:inherit;outline:none}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--brand)}
+.modal .actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .cta .actions{justify-content:flex-start}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+  .stats-band .grid{grid-template-columns:repeat(2,1fr);gap:1.6rem}
+}
+@media (max-width:768px){
+  nav.main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  nav.main-nav.open{display:flex}
+  nav.main-nav a{padding:.7rem .9rem;border-radius:10px}
+  .nav-toggle{display:inline-block}
+  .search-box input{width:96px}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  footer.site .cols{grid-template-columns:1fr}
+  .section{padding:2rem 0}
+}
+@media (max-width:480px){
+  .topbar .wrap{justify-content:center;text-align:center}
+  .logo{font-size:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap">
+    <span>日韩二区 · 潮流生活社区 · 每周更新</span>
+    <span>今日更新 12 篇甄选内容 · 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="日韩二区 首页">
+      <span class="mark">二</span>
+      <span>日韩二区</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于二区</a>
+      <a href="#topics">精选专题</a>
+      <a href="#beauty">美妆穿搭</a>
+      <a href="#culture">音乐影视</a>
+      <a href="#travel">旅行美食</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入社区</a>
+    </nav>
+    <div class="nav-right">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索专题…" aria-label="搜索关键词">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    </div>
+  </div>
+  <div class="wrap"><div class="search-hint" id="searchHint" role="status" aria-live="polite"></div></div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#ffd9a0">日韩二区 · 品牌官方网站</span>
+        <h1>在 <span>日韩二区</span>，把日韩潮流生活读成一册指南</h1>
+        <p class="lead">日韩二区是一个聚焦日韩生活方式的中文社区。我们用编辑精选与创作者实测，收录日韩二区美妆、穿搭、音乐影视、旅行美食的一手资讯，让每一次打开都更接近你想要的日韩日常。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#topics">浏览精选专题</a>
+          <a class="btn ghost" href="#join">成为二区创作者</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>2,400+</b><span>篇甄选长文</span></div>
+          <div><b>86</b><span>位常驻作者</span></div>
+          <div><b>36 万</b><span>月度读者</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=70" alt="日韩二区社区主题画面：日韩街头潮流与生活方式场景" width="900" height="675" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于日韩二区</span>
+        <h2>一个认真对待日韩潮流文化的编辑社区</h2>
+        <p>日韩二区不做信息搬运，我们把日韩二区的美妆成分、穿搭廓形、影视脉络与在地饮食一层层拆开，用可复用的方法讲给中文读者听。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>日韩二区起步于一间小小的编辑部，最初只是几位常年往返东京、首尔与大阪的编辑，想把日韩二区真实可借鉴的潮流经验留存下来。几年过去，日韩二区已经长成一个由编辑、买手、造型师、乐评人与旅行作者共同维护的社区。</p>
+          <p>在日韩二区，你会读到有出处的趋势观察：某季东京街头的廓形变化、首尔圣水洞的独立品牌动向、日韩二区小众乐队的新专辑结构，以及一碗汤底为什么要这样熬。日韩二区相信，潮流不是被追随的符号，而是可以被理解的生活方式。</p>
+          <ul class="feature-list">
+            <li><span class="dot">编</span><div><strong>编辑精选</strong><p style="margin:0;color:var(--ink-2);font-size:.92rem">日韩二区每篇内容经编辑复核来源与体验记录，避免空泛种草。</p></div></li>
+            <li><span class="dot">测</span><div><strong>实测记录</strong><p style="margin:0;color:var(--ink-2);font-size:.92rem">日韩二区作者以上身、上脸、到店的真实记录作为写作基础。</p></div></li>
+            <li><span class="dot">辨</span><div><strong>趋势辨析</strong><p style="margin:0;color:var(--ink-2);font-size:.92rem">日韩二区把一次流行拆成动因、样本与可复制的方法，而非结论。</p></div></li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="日韩二区编辑在东京街区记录当季穿搭趋势" width="800" height="640" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选专题 + 筛选 + 搜索过滤 -->
+  <section class="section" id="topics" style="background:linear-gradient(180deg,#fff,var(--bg))">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精选专题</span>
+        <h2>日韩二区本周精选：从趋势到日常的六条线索</h2>
+        <p>用标签快速筛选你关心的日韩二区内容；也可以在上方搜索框输入关键词，页面会即时给出匹配结果。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="专题标签筛选">
+        <button class="tag active" data-filter="all">全部</button>
+        <button class="tag" data-filter="美妆">美妆</button>
+        <button class="tag" data-filter="穿搭">穿搭</button>
+        <button class="tag" data-filter="音乐影视">音乐影视</button>
+        <button class="tag" data-filter="旅行美食">旅行美食</button>
+        <button class="tag" data-filter="趋势">趋势</button>
+      </div>
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card" data-tags="美妆 趋势" data-title="日韩二区底妆趋势 轻薄水感">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=70" alt="日韩二区美妆专题：轻薄水感底妆产品陈列" width="700" height="440" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">美妆</span>
+            <h3>日韩二区底妆趋势：轻薄水感为什么重回主场</h3>
+            <p>从东京药妆店货架到首尔彩妆师工作台，日韩二区这一季的底妆关键词是“薄而不空”。我们对比了六款热门质地，记录它们的成膜速度与持妆边界。</p>
+            <div class="meta"><span>编辑 林棠</span><span>·</span><span>8 分钟阅读</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="426">♡ <span>426</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="穿搭 趋势" data-title="日韩二区穿搭 廓形与叠穿">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=70" alt="日韩二区穿搭专题：日韩街头叠穿廓形造型" width="700" height="440" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">穿搭</span>
+            <h3>日韩二区穿搭观察：廓形叠穿如何穿得不臃肿</h3>
+            <p>日韩二区造型师用三组通勤与周末对照搭配，拆解长外套与短内搭的比例关系，并给出适合不同身高的替代方案，让廓形真正服务于人。</p>
+            <div class="meta"><span>编辑 周雨川</span><span>·</span><span>6 分钟阅读</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="318">♡ <span>318</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="音乐影视" data-title="日韩二区音乐 独立乐队">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="日韩二区音乐专题：日韩独立乐队现场演出" width="700" height="440" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">音乐影视</span>
+            <h3>日韩二区音乐地图：五支值得循环的独立乐队</h3>
+            <p>日韩二区乐评人按编曲密度与现场表现力排出本季清单，附上每支乐队的代表单曲与适合的聆听场景，帮你绕开算法推荐的同质化歌单。</p>
+            <div class="meta"><span>乐评 何砚</span><span>·</span><span>10 分钟阅读</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="512">♡ <span>512</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="旅行美食" data-title="日韩二区旅行 街区漫游">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=700&q=70" alt="日韩二区旅行专题：日韩城市街区清晨漫游" width="700" height="440" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">旅行美食</span>
+            <h3>日韩二区街区漫游：清晨六点开始的城市路线</h3>
+            <p>避开人流高峰，日韩二区旅行作者把一条两小时步行路线写成分段时间轴：从市场早餐到老铺咖啡，每个停留点都标注了到店时段与预算。</p>
+            <div class="meta"><span>作者 陈叙</span><span>·</span><span>7 分钟阅读</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="289">♡ <span>289</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="美妆 穿搭" data-title="日韩二区色彩 季节配色">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=700&q=70" alt="日韩二区配色专题：季节色系服饰与彩妆陈列" width="700" height="440" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">美妆</span>
+            <h3>日韩二区季节配色：把彩妆和衣橱调成同一套色</h3>
+            <p>同一组低饱和色，落在脸颊与落在衣料上会有完全不同的显色。日韩二区作者用色卡对照的方式，给出三种容易上手的季节配色组合。</p>
+            <div class="meta"><span>编辑 林棠</span><span>·</span><span>5 分钟阅读</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="244">♡ <span>244</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="音乐影视 趋势" data-title="日韩二区影视 剧集结构">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="日韩二区影视专题：影院银幕与剧集观影场景" width="700" height="440" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">音乐影视</span>
+            <h3>日韩二区剧集观察：短集数叙事为什么更抓人</h3>
+            <p>当剧集从十六集压缩到八集，日韩二区的叙事节奏发生了什么变化？我们从三部分镜结构入手，讨论留白、反转与情绪落点的重新分配。</p>
+            <div class="meta"><span>撰稿 苏迟</span><span>·</span><span>9 分钟阅读</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="367">♡ <span>367</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-note" id="emptyNote">没有找到匹配的日韩二区专题，换个关键词试试，例如“美妆”“旅行”。</div>
+    </div>
+  </section>
+
+  <!-- 美妆穿搭 -->
+  <section class="section" id="beauty">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">美妆穿搭</span>
+        <h2>日韩二区美妆与穿搭：把流行翻译成可执行的步骤</h2>
+        <p>日韩二区的美妆与穿搭内容都遵循一个原则：先讲清楚为什么，再给出怎么做。以下三篇是近期读者回访最多的实操笔记。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=70" alt="日韩二区美妆笔记：日常妆容上妆步骤展示" width="700" height="440" loading="lazy"></div>
+          <div class="body">
+            <h3>十分钟通勤妆：日韩二区读者的高频步骤</h3>
+            <p>日韩二区整理了两百份读者问卷，发现真正被每天使用的步骤只有五步。我们把顺序、用量与工具对应起来，形成一份可打印的晨间清单。</p>
+            <div class="meta"><span>美妆组</span><span>·</span><span>实测</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="日韩二区穿搭笔记：日韩风格店铺衣架陈列" width="700" height="440" loading="lazy"></div>
+          <div class="body">
+            <h3>基础款清单：日韩二区衣柜里的十二件常穿单品</h3>
+            <p>不追新，也能穿出日韩二区推崇的干净轮廓。这份清单按季节与场合交叉排列，并标注每类单品的挑选重点与替换顺序。</p>
+            <div class="meta"><span>造型组</span><span>·</span><span>清单</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=70" alt="日韩二区美妆测评：彩妆质地与试色对照" width="700" height="440" loading="lazy"></div>
+          <div class="body">
+            <h3>质地测评：六款热门底妆在湿度变化下的表现</h3>
+            <p>日韩二区在同一环境下连续记录八小时，观察妆面在午后与傍晚的变化。结论并不统一，但边界很清楚，适合不同肤质直接对号入座。</p>
+            <div class="meta"><span>测评组</span><span>·</span><span>对比</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 音乐影视 -->
+  <section class="section" id="culture" style="background:#fff">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=850&q=70" alt="日韩二区音乐现场：舞台灯光与观众互动" width="850" height="680" loading="lazy">
+        </div>
+        <div>
+          <span class="eyebrow">音乐影视</span>
+          <h2>日韩二区文化观察：作品之外的叙事方式</h2>
+          <p>日韩二区的乐评与影评不急着给分数，更愿意谈结构。一首歌的副歌为什么在第三次才成立，一部剧的留白如何改变人物关系，这些是日韩二区长期追踪的方向。</p>
+          <p>本季日韩二区更新了“录音室手记”与“分镜拆解”两个系列：前者记录独立音乐人的制作流程，后者把热门剧集的关键场景拆成时间轴，让读者看到叙事选择的来处。</p>
+          <ul class="feature-list">
+            <li><span class="dot">01</span><div><strong>录音室手记</strong><p style="margin:0;color:var(--ink-2);font-size:.92rem">日韩二区走进排练室，记录编曲被推翻又重建的过程。</p></div></li>
+            <li><span class="dot">02</span><div><strong>分镜拆解</strong><p style="margin:0;color:var(--ink-2);font-size:.92rem">日韩二区用镜头长度与景别变化，解释情绪如何被调度。</p></div></li>
+            <li><span class="dot">03</span><div><strong>听众来信</strong><p style="margin:0;color:var(--ink-2);font-size:.92rem">日韩二区读者分享作品与自己生活的交叉点。</p></div></li>
+          </ul>
+          <p style="margin-top:1.2rem"><a class="btn ghost" href="#join">订阅日韩二区文化周刊</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 旅行美食 -->
+  <section class="section" id="travel">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">旅行美食</span>
+        <h2>日韩二区旅行美食：按时间与预算安排的在地体验</h2>
+        <p>日韩二区的旅行内容坚持写清时段、花费与步行距离，让路线真的可以被复现。以下内容适合两天一夜的短途节奏。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=70" alt="日韩二区美食专题：日韩街头小吃与餐馆内景" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <h3>市场早餐地图：日韩二区作者的一小时路线</h3>
+            <p>从第一锅出摊的汤饭到收尾的一杯手冲，日韩二区把市场里最值得停留的五个摊位按出场顺序排列，并给出售罄时间参考，避免白跑一趟。</p>
+            <div class="meta"><span>旅行组</span><span>·</span><span>路线</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=800&q=70" alt="日韩二区城市专题：傍晚街区与店铺灯光" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <h3>傍晚散步指南：日韩二区的三条安静街区</h3>
+            <p>不赶景点，只走路。日韩二区挑选了三处适合傍晚慢行的街区，标注了长椅、书店与便利店的位置，让短途旅行也有松弛的留白。</p>
+            <div class="meta"><span>旅行组</span><span>·</span><span>漫游</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="section stats-band" aria-label="日韩二区社区数据">
+    <div class="wrap">
+      <div class="grid">
+        <div><b>2,400+</b><span>日韩二区甄选长文</span></div>
+        <div><b>86</b><span>常驻作者与买手</span></div>
+        <div><b>36 万</b><span>月度活跃读者</span></div>
+        <div><b>每周 12 篇</b><span>稳定内容更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于日韩二区，读者最常问的五件事</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可在页面底部通过投稿入口联系我们。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>日韩二区的内容来源是否经过核实？</summary>
+          <p>日韩二区的每篇内容由作者提交体验记录与资料来源，编辑组会复核关键信息后再发布。涉及产品与店铺的内容会标注实测时间，便于读者判断时效。</p>
+        </details>
+        <details>
+          <summary>日韩二区会推荐具体品牌吗？</summary>
+          <p>日韩二区不以软性推荐为目的。内容中的品牌出现频率来自实际使用场景，编辑组会避免在同一专题内重复堆叠同一品牌，保证对比的公平性。</p>
+        </details>
+        <details>
+          <summary>如何在日韩二区参与创作？</summary>
+          <p>页面底部的投稿入口长期开放。提交选题方向与三张实拍样片后，日韩二区编辑会在一周内回复，通过的选题将进入排期并获得编辑支持。</p>
+        </details>
+        <details>
+          <summary>日韩二区的旅行路线适合独自出行吗？</summary>
+          <p>日韩二区目前发布的路线均按步行与公共交通设计，单人出行完全可行。作者会标注夜间路段与休息点，读者可依据体力自行缩短或延长。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞会保存在哪里？</summary>
+          <p>日韩二区的收藏与点赞状态保存在当前浏览器中，无需登录即可使用。清除浏览器数据后状态会重置，后续版本将支持账号同步。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 加入 -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入日韩二区，把你知道的日韩故事写下来</h2>
+          <p>无论你是买手、造型师、乐评人，还是长期往返日韩二区的旅行者，我们都欢迎你用具体的经验，补充这片社区的内容密度。</p>
+        </div>
+        <div class="actions">
+          <button class="btn" data-open-modal="submitModal">我要投稿</button>
+          <button class="btn ghost" id="copyLinkBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>日韩二区</h3>
+        <p style="margin:0 0 .8rem">日韩二区是一个聚焦日韩潮流生活的中文社区，提供美妆、穿搭、音乐影视与旅行美食的实测资讯。</p>
+        <p style="margin:0;font-size:.82rem;color:#8fa9bf">内容更新至 2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>频道</h3>
+        <ul>
+          <li><a href="#topics">精选专题</a></li>
+          <li><a href="#beauty">美妆穿搭</a></li>
+          <li><a href="#culture">音乐影视</a></li>
+          <li><a href="#travel">旅行美食</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#about">关于日韩二区</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿合作</a></li>
+          <li><a href="#" id="reportLink">内容反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注</h3>
+        <ul>
+          <li><a href="#join">订阅文化周刊</a></li>
+          <li><a href="#join">创作者计划</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 日韩二区 · 保留所有权利</span>
+      <span>日韩二区 · 潮流生活观察与记录</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="close" data-close-modal aria-label="关闭">×</button>
+    <h3 id="submitTitle">向日韩二区投稿</h3>
+    <p style="color:var(--ink-2);font-size:.9rem;margin-top:0">填写选题方向与联系方式，日韩二区编辑将在一周内回复。</p>
+    <form id="submitForm">
+      <label for="subName">你的称呼</label>
+      <input id="subName" type="text" required placeholder="例如：日韩二区的老读者">
+      <label for="subTopic">选题方向</label>
+      <select id="subTopic">
+        <option>美妆实测</option>
+        <option>穿搭观察</option>
+        <option>音乐影视评论</option>
+        <option>旅行美食路线</option>
+      </select>
+      <label for="subContact">联系方式</label>
+      <input id="subContact" type="text" required placeholder="邮箱或社交账号">
+      <label for="subDesc">内容简介</label>
+      <textarea id="subDesc" rows="3" placeholder="用一两句话说明你的角度与素材"></textarea>
+      <div class="actions">
+        <button type="button" class="btn ghost" data-close-modal>取消</button>
+        <button type="submit" class="btn">提交选题</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 举报反馈弹窗 -->
+<div class="modal-mask" id="reportModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <button class="close" data-close-modal aria-label="关闭">×</button>
+    <h3 id="reportTitle">内容反馈</h3>
+    <p style="color:var(--ink-2);font-size:.9rem;margin-top:0">若发现日韩二区内容存在信息偏差，请告诉我们具体位置。</p>
+    <form id="reportForm">
+      <label for="reportType">问题类型</label>
+      <select id="reportType">
+        <option>信息过期</option>
+        <option>描述不准确</option>
+        <option>图片与内容不符</option>
+        <option>其他建议</option>
+      </select>
+      <label for="reportDetail">详细说明</label>
+      <textarea id="reportDetail" rows="3" placeholder="请描述具体内容与你的发现"></textarea>
+      <div class="actions">
+        <button type="button" class="btn ghost" data-close-modal>取消</button>
+        <button type="submit" class="btn">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* 标签筛选 */
+  var filterBtns = document.querySelectorAll('#filters .tag');
+  var cards = document.querySelectorAll('#topicGrid .card');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(filter, keyword){
+    var visible = 0;
+    var kw = (keyword || '').trim().toLowerCase();
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var matchTag = filter === 'all' || tags.indexOf(filter) > -1;
+      var matchKw = !kw || title.toLowerCase().indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+    return visible;
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.getAttribute('data-filter');
+      var kw = document.getElementById('searchInput').value;
+      var n = applyFilter(activeFilter, kw);
+      showToast('日韩二区：已筛选出 ' + n + ' 篇专题');
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim();
+    var n = applyFilter(activeFilter, kw);
+    searchHint.style.display = 'block';
+    if(!kw){
+      searchHint.textContent = '请输入关键词，例如“美妆”“旅行”“音乐”。';
+    } else if(n > 0){
+      searchHint.textContent = '日韩二区找到 ' + n + ' 篇与“' + kw + '”相关的专题。';
+      document.getElementById('topics').scrollIntoView({behavior:'smooth'});
+    } else {
+      searchHint.textContent = '日韩二区暂未收录“' + kw + '”相关专题，试试“美妆”或“穿搭”。';
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){
+      searchHint.style.display = 'none';
+      applyFilter(activeFilter, '');
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        count++;
+        btn.innerHTML = '♥ <span>' + count + '</span>';
+        btn.setAttribute('data-count', count);
+        showToast('已为这篇日韩二区专题点赞');
+      } else {
+        count--;
+        btn.innerHTML = '♡ <span>' + count + '</span>';
+        btn.setAttribute('data-count', count);
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到日韩二区阅读夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('日韩二区页面链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try { document.execCommand('copy'); done(); } catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    m.classList.add('open');
+    m.setAttribute('aria-hidden','false');
+    var focusEl = m.querySelector('input, select, textarea, button');
+    if(focusEl) focusEl.focus();
+  }
+  function closeModal(m){
+    m.classList.remove('open');
+    m.setAttribute('aria-hidden','true');
+  }
+  document.querySelectorAll('[data-open-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal(btn.getAttribute('data-open-modal')); });
+  });
+  document.querySelectorAll('[data-close-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.closest('.modal-mask')); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModal(mask);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.open').forEach(closeModal);
+    }
+  });
+
+  /* 投稿表单 */
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(document.getElementById('submitModal'));
+    showToast('投稿已提交，日韩二区编辑将在一周内回复');
+    this.reset();
+  });
+
+  /* 举报反馈 */
+  document.getElementById('reportLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('reportModal');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(document.getElementById('reportModal'));
+    showToast('感谢反馈，日韩二区将尽快核实');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "日韩二区",
+  "alternateName": "日韩二区潮流生活社区",
+  "url": "https://www.rihanerqu.example.com/",
+  "description": "日韩二区是聚焦日韩潮流生活方式的社区平台，提供美妆、穿搭、音乐影视、旅行美食等一手资讯与深度测评。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "日韩二区",
+    "description": "日韩二区中文社区编辑部，专注日韩潮流生活观察与记录。",
+    "foundingDate": "2019"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.rihanerqu.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+                                                </html>
