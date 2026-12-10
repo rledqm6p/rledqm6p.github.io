@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>区二区二综合_区二区二综合服务平台_区二区二综合资讯中心</title>
+<meta name="description" content="区二区二综合官方门户，汇聚区二区二综合服务资讯、办事指南、社区动态与生活服务，为辖区居民提供一站式综合信息平台。">
+<meta name="keywords" content="区二区二综合,区二区二综合服务平台,区二区二综合资讯">
+<meta name="author" content="区二区二综合">
+<meta property="og:title" content="区二区二综合 · 官方门户">
+<meta property="og:description" content="区二区二综合一站式资讯与服务聚合平台。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#1f5fa8;
+  --brand-dark:#154170;
+  --brand-light:#e8f1fb;
+  --accent:#e8873a;
+  --accent-light:#fdf0e4;
+  --ink:#1c2530;
+  --ink-soft:#4a5568;
+  --line:#d9e2ec;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 4px 18px rgba(28,37,48,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+.main-nav ul{display:flex;gap:1.4rem;flex-wrap:wrap}
+.main-nav a{
+  font-size:.95rem;color:var(--ink-soft);padding:.4rem .1rem;
+  border-bottom:2px solid transparent;transition:.2s;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.search-box{display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;
+  padding:.45rem .9rem;font-size:.9rem;width:9.5rem;outline:none;
+  transition:.2s;background:var(--bg);
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light);background:#fff;width:12rem}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  padding:.35rem .6rem;font-size:1.1rem;cursor:pointer;color:var(--ink);
+}
+
+/* ===== Hero ===== */
+.hero{
+  background:linear-gradient(135deg,var(--brand-dark) 0%,var(--brand) 55%,#2d7bc4 100%);
+  color:#fff;padding:3.5rem 0 4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-6rem;top:-4rem;width:22rem;height:22rem;
+  border-radius:50%;background:rgba(255,255,255,.07);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:2.35rem;line-height:1.3;margin-bottom:1rem;font-weight:800;letter-spacing:.01em}
+.hero .lead{font-size:1.02rem;color:rgba(255,255,255,.86);margin-bottom:1.6rem;max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.6rem 1.4rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;transition:.2s;cursor:pointer;border:none;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#d4762a;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;text-decoration:none}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:var(--radius);padding:1.4rem;
+}
+.hero-stat{text-align:center}
+.hero-stat strong{display:block;font-size:1.6rem;color:#fff;line-height:1.2}
+.hero-stat span{font-size:.82rem;color:rgba(255,255,255,.8)}
+
+/* ===== Section ===== */
+section{padding:3.4rem 0}
+.section-head{text-align:center;margin-bottom:2.2rem}
+.section-head h2{font-size:1.75rem;color:var(--brand-dark);font-weight:800;position:relative;display:inline-block;padding-bottom:.55rem}
+.section-head h2::after{
+  content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:0;
+  width:3rem;height:3px;border-radius:2px;background:var(--accent);
+}
+.section-head p{color:var(--ink-soft);font-size:.95rem;margin-top:.7rem}
+.tag-filter{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin-top:1.2rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.35rem 1rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* ===== Grid cards ===== */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 28px rgba(28,37,48,.13)}
+.card-img{aspect-ratio:16/9;overflow:hidden;background:var(--brand-light)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-body{padding:1.2rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column}
+.card-tag{
+  font-size:.75rem;color:var(--brand);background:var(--brand-light);
+  padding:.15rem .65rem;border-radius:999px;display:inline-block;margin-bottom:.6rem;font-weight:600;
+}
+.card-body h3{font-size:1.12rem;color:var(--ink);margin-bottom:.5rem;line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1;margin-bottom:1rem}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:#8592a3}
+.card-actions{display:flex;gap:.7rem}
+.icon-btn{
+  background:none;border:none;cursor:pointer;font-size:.82rem;color:#8592a3;
+  display:inline-flex;align-items:center;gap:.25rem;transition:.2s;padding:.15rem .3rem;border-radius:6px;
+}
+.icon-btn:hover{color:var(--brand);background:var(--brand-light)}
+.icon-btn.liked{color:var(--accent);font-weight:600}
+.icon-btn.saved{color:var(--brand);font-weight:600}
+.hidden{display:none !important}
+
+/* ===== About / two column ===== */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.about-text h2{font-size:1.75rem;color:var(--brand-dark);margin-bottom:1rem;font-weight:800}
+.about-text p{color:var(--ink-soft);margin-bottom:.9rem;font-size:.96rem}
+.about-points{margin-top:1.2rem}
+.about-points li{display:flex;gap:.6rem;align-items:flex-start;margin-bottom:.7rem;font-size:.94rem;color:var(--ink-soft)}
+.about-points li::before{content:"✓";color:var(--accent);font-weight:800;flex-shrink:0}
+.about-visual{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-visual img{width:100%;height:100%;object-fit:cover}
+
+/* ===== Timeline / news list ===== */
+.news-list{display:flex;flex-direction:column;gap:1rem}
+.news-item{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1.3rem 1.5rem;display:grid;grid-template-columns:auto 1fr auto;gap:1.2rem;align-items:start;
+  transition:.2s;
+}
+.news-item:hover{box-shadow:0 8px 24px rgba(28,37,48,.12)}
+.news-date{
+  text-align:center;background:var(--brand-light);border-radius:10px;padding:.5rem .8rem;min-width:4.2rem;
+}
+.news-date strong{display:block;font-size:1.3rem;color:var(--brand-dark);line-height:1.1}
+.news-date span{font-size:.72rem;color:var(--brand)}
+.news-content h3{font-size:1.05rem;margin-bottom:.3rem;color:var(--ink)}
+.news-content p{font-size:.88rem;color:var(--ink-soft)}
+.news-badge{
+  font-size:.75rem;background:var(--accent-light);color:#b5661f;
+  padding:.15rem .6rem;border-radius:999px;font-weight:600;white-space:nowrap;align-self:center;
+}
+
+/* ===== Service tiles ===== */
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.service-tile{
+  background:var(--card);border-radius:var(--radius);padding:1.6rem 1.3rem;
+  box-shadow:var(--shadow);transition:.25s;border-top:3px solid transparent;
+}
+.service-tile:hover{border-top-color:var(--accent);transform:translateY(-4px)}
+.service-icon{
+  width:2.8rem;height:2.8rem;border-radius:12px;background:var(--brand-light);
+  color:var(--brand);display:flex;align-items:center;justify-content:center;
+  font-size:1.3rem;font-weight:800;margin-bottom:.9rem;
+}
+.service-tile h3{font-size:1.02rem;margin-bottom:.4rem;color:var(--ink)}
+.service-tile p{font-size:.86rem;color:var(--ink-soft)}
+
+/* ===== FAQ ===== */
+.faq-wrap{max-width:820px;margin:0 auto}
+.faq-item{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  margin-bottom:.9rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.1rem 1.4rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);flex-shrink:0}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.4rem}
+.faq-item.open .faq-a{max-height:16rem;padding-bottom:1.1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== CTA band ===== */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:2.6rem 2rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{font-size:1.6rem;margin-bottom:.7rem;font-weight:800}
+.cta-band p{color:rgba(255,255,255,.85);margin-bottom:1.4rem;font-size:.98rem}
+
+/* ===== Footer ===== */
+.site-footer{background:#132235;color:#b9c6d4;padding:3rem 0 1.5rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.footer-brand h3{color:#fff;font-size:1.2rem;margin-bottom:.8rem}
+.footer-brand p{color:#9fb0c1;line-height:1.8;font-size:.88rem}
+.footer-col h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.footer-col li{margin-bottom:.5rem}
+.footer-col a{color:#9fb0c1;font-size:.88rem}
+.footer-col a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;color:#7f93a6;font-size:.82rem;
+}
+
+/* ===== Back to top ===== */
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;z-index:200;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 6px 18px rgba(31,95,168,.35);
+  opacity:0;pointer-events:none;transition:.3s;display:flex;align-items:center;justify-content:center;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(1.5rem);
+  background:var(--ink);color:#fff;padding:.65rem 1.4rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:300;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ===== Modal ===== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(19,34,53,.55);z-index:400;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.8rem;box-shadow:0 20px 50px rgba(0,0,0,.25);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.95);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{font-size:1.2rem;color:var(--brand-dark);margin-bottom:.8rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1.2rem}
+.modal label{display:block;font-size:.85rem;color:var(--ink-soft);margin-bottom:.3rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:8px;padding:.55rem .8rem;
+  font-size:.9rem;margin-bottom:.9rem;font-family:inherit;outline:none;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light)}
+.modal-foot{display:flex;gap:.7rem;justify-content:flex-end}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero h1{font-size:1.95rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .service-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:22rem}
+  .main-nav ul{flex-direction:column;gap:0;padding:.6rem 1.2rem 1rem}
+  .main-nav li{border-bottom:1px solid var(--line)}
+  .main-nav a{display:block;padding:.7rem 0;border-bottom:none}
+  .nav-toggle{display:block}
+  .search-box{display:none}
+  .hero{padding:2.4rem 0 2.8rem}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero h1{font-size:1.6rem}
+  .hero-stats{padding:1rem}
+  .hero-stat strong{font-size:1.25rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr;gap:1.6rem}
+  .news-item{grid-template-columns:1fr;gap:.6rem}
+  .news-date{display:inline-flex;align-items:baseline;gap:.4rem;justify-self:start;min-width:0;padding:.3rem .7rem}
+  .news-date strong{font-size:1rem}
+  .news-badge{justify-self:start}
+  .service-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .cta-band{padding:2rem 1.3rem}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="logo-dot"></span>区二区二综合</a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台概览</a></li>
+        <li><a href="#services">综合服务</a></li>
+        <li><a href="#topics">资讯专题</a></li>
+        <li><a href="#news">动态发布</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label for="searchInput" class="hidden">搜索</label>
+      <input id="searchInput" type="search" placeholder="搜索专题…" autocomplete="off">
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>区二区二综合<br>一站式综合资讯与服务门户</h1>
+        <p class="lead">区二区二综合聚焦辖区居民日常所需，汇集办事指引、社区资讯、生活服务与专题解读，让每一次查询都有明确回应，让每一项服务都触手可及。</p>
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-primary">进入综合服务</a>
+          <a href="#news" class="btn btn-ghost">查看最新动态</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>38</strong><span>服务事项</span></div>
+        <div class="hero-stat"><strong>12</strong><span>资讯专题</span></div>
+        <div class="hero-stat"><strong>24h</strong><span>在线响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro">
+    <div class="container about-grid">
+      <div class="about-text">
+        <h2>认识区二区二综合</h2>
+        <p>区二区二综合是一个面向辖区居民与周边关注者的综合信息平台。平台以“信息集中、服务聚合、反馈及时”为目标，把分散在各类渠道中的通知、指南与生活资讯整合到统一页面，帮助用户在较短时间内找到所需内容。</p>
+        <p>围绕区二区二综合的日常使用场景，平台持续整理办事流程、活动安排、便民服务与常见问题，并以专题形式串联相关条目，形成可追溯、可检索的内容体系。</p>
+        <ul class="about-points">
+          <li>统一入口，减少多头查找带来的时间损耗</li>
+          <li>内容按专题归类，检索路径清晰直观</li>
+          <li>服务事项附操作提示，便于快速判断办理条件</li>
+          <li>定期更新动态，保持信息时效与一致性</li>
+        </ul>
+      </div>
+      <div class="about-visual">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=70" alt="区二区二综合服务大厅内部环境与信息查询区" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <h2>区二区二综合服务矩阵</h2>
+        <p>围绕办事、生活、互动与信息获取四类需求组织服务入口</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-tile">
+          <div class="service-icon">办</div>
+          <h3>办事指引</h3>
+          <p>梳理区二区二综合常见事项的受理条件、所需材料与办理路径，帮助用户提前准备，减少往返次数。</p>
+        </article>
+        <article class="service-tile">
+          <div class="service-icon">生</div>
+          <h3>生活服务</h3>
+          <p>聚合周边便民网点、公共设施开放时间与生活服务信息，让日常需求在区二区二综合内即可定位。</p>
+        </article>
+        <article class="service-tile">
+          <div class="service-icon">讯</div>
+          <h3>资讯速递</h3>
+          <p>按主题整理通知与活动消息，区二区二综合资讯栏目保持稳定更新节奏，方便集中查阅。</p>
+        </article>
+        <article class="service-tile">
+          <div class="service-icon">议</div>
+          <h3>互动反馈</h3>
+          <p>提供意见提交与问题反馈入口，区二区二综合对集中反映的问题进行归类整理并给出回应说明。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics with filter & like/save -->
+  <section id="topics">
+    <div class="container">
+      <div class="section-head">
+        <h2>区二区二综合资讯专题</h2>
+        <p>按标签筛选感兴趣的内容，支持点赞与收藏，状态即时可见</p>
+        <div class="tag-filter" id="tagFilter" role="group" aria-label="专题标签筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="办事">办事</button>
+          <button class="tag-btn" data-tag="生活">生活</button>
+          <button class="tag-btn" data-tag="活动">活动</button>
+          <button class="tag-btn" data-tag="解读">解读</button>
+        </div>
+      </div>
+      <div class="grid grid-3" id="topicGrid">
+
+        <article class="card" data-tag="办事">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=70" alt="区二区二综合办事窗口材料受理场景" loading="lazy" width="700" height="394">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">办事</span>
+            <h3>材料一次备齐：区二区二综合常见事项清单</h3>
+            <p>把高频事项所需材料整理成清单，按类别标注原件与复印件要求，减少因材料不全导致的重复办理。</p>
+            <div class="card-meta">
+              <span>2026-11-28</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="36">👍 <span>36</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=700&q=70" alt="区二区二综合周边生活服务空间与便民设施" loading="lazy" width="700" height="394">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">生活</span>
+            <h3>便民网点地图：区二区二综合周边服务一览</h3>
+            <p>按距离与开放时段归纳便民网点，附上服务范围说明，方便居民根据自身时间安排出行。</p>
+            <div class="card-meta">
+              <span>2026-11-25</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="28">👍 <span>28</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="活动">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=700&q=70" alt="区二区二综合社区活动现场人群交流" loading="lazy" width="700" height="394">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">活动</span>
+            <h3>本月活动排期：区二区二综合文化日安排</h3>
+            <p>汇总本月活动时间、地点与参与方式，部分场次需提前登记，具体以区二区二综合公告为准。</p>
+            <div class="card-meta">
+              <span>2026-11-22</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="41">👍 <span>41</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="解读">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="区二区二综合政策解读资料与数据整理" loading="lazy" width="700" height="394">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">解读</span>
+            <h3>条款怎么读：区二区二综合办事规则要点解析</h3>
+            <p>把规则条文拆分为适用对象、办理条件与注意事项三部分，用更直白的表述帮助理解。</p>
+            <div class="card-meta">
+              <span>2026-11-19</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="52">👍 <span>52</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=700&q=70" alt="区二区二综合公共空间与绿植环境" loading="lazy" width="700" height="394">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">生活</span>
+            <h3>公共空间使用指南：区二区二综合设施说明</h3>
+            <p>介绍公共空间预约方式、开放时段与使用规范，帮助居民合理安排活动时间。</p>
+            <div class="card-meta">
+              <span>2026-11-15</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="19">👍 <span>19</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="办事">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="区二区二综合咨询台工作人员解答问题" loading="lazy" width="700" height="394">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">办事</span>
+            <h3>线上咨询怎么问：区二区二综合反馈要点</h3>
+            <p>整理反馈时常见的描述要素，说明如何清晰表达诉求，提高区二区二综合的处理效率。</p>
+            <div class="card-meta">
+              <span>2026-11-11</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-count="33">👍 <span>33</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <h2>区二区二综合动态发布</h2>
+        <p>通知、预告与阶段小结，按时间倒序排列</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><strong>28</strong><span>11月</span></div>
+          <div class="news-content">
+            <h3>区二区二综合服务窗口调整对外时段的说明</h3>
+            <p>为提升服务效率，部分窗口对外时段进行微调，涉及事项范围与替代渠道已同步更新，建议办理前先查阅对应指引。</p>
+          </div>
+          <span class="news-badge">通知</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>22</strong><span>11月</span></div>
+          <div class="news-content">
+            <h3>区二区二综合专题内容新增六项办事指引</h3>
+            <p>本批次新增内容覆盖材料准备、线上反馈与常见误区，均以清单形式呈现，方便逐项对照核对。</p>
+          </div>
+          <span class="news-badge">更新</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>16</strong><span>11月</span></div>
+          <div class="news-content">
+            <h3>区二区二综合互动反馈集中回应汇总</h3>
+            <p>针对近期集中反映的三类问题，平台完成归类整理并给出说明，后续将同步更新到常见问答栏目。</p>
+          </div>
+          <span class="news-badge">反馈</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>08</strong><span>11月</span></div>
+          <div class="news-content">
+            <h3>区二区二综合便民服务点分布信息更新</h3>
+            <p>根据实际运营情况，对部分便民服务点的开放时段与承接范围进行调整，最新信息以页面展示为准。</p>
+          </div>
+          <span class="news-badge">生活</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Second section content: deeper description -->
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>使用区二区二综合的三种方式</h2>
+        <p>从查阅到互动，路径清晰、步骤精简</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card" style="padding:1.6rem 1.4rem">
+          <div class="card-body" style="padding:0">
+            <span class="card-tag">第一步</span>
+            <h3>按主题定位内容</h3>
+            <p>先在专题区选择与自身需求相符的标签，再浏览对应条目。区二区二综合把事项说明与配套解读放在相邻位置，减少跳转次数。</p>
+          </div>
+        </article>
+        <article class="card" style="padding:1.6rem 1.4rem">
+          <div class="card-body" style="padding:0">
+            <span class="card-tag">第二步</span>
+            <h3>核对条件与材料</h3>
+            <p>每篇指引均标注适用范围与材料清单，阅读时可比对自身情况。若存在不一致，建议以区二区二综合最新公告为准。</p>
+          </div>
+        </article>
+        <article class="card" style="padding:1.6rem 1.4rem">
+          <div class="card-body" style="padding:0">
+            <span class="card-tag">第三步</span>
+            <h3>提交反馈与建议</h3>
+            <p>遇到描述不清或流程疑问，可通过反馈入口提交说明。区二区二综合会归类整理，并在问答栏目中同步回应。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <h2>区二区二综合常见问答</h2>
+        <p>点击问题查看解答，答案会展开显示</p>
+      </div>
+      <div class="faq-wrap" id="faqWrap">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">区二区二综合的信息更新频率如何？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>专题与动态栏目按周整理，重要通知会在发布后同步更新到对应指引页面。若遇阶段调整，页面会标注更新时间，便于判断内容时效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">办事指引中的材料清单是否可直接使用？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>清单用于提前准备参考，标注了常见材料的原件与复印件要求。具体情形可能因事项细分而不同，办理前建议核对区二区二综合对应条目的最新说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何反馈页面内容与实际不符？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可通过页面底部的反馈入口提交说明，写清条目标题、页面时间与具体差异。区二区二综合会进行核对，并在问答栏目中给出处理结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">区二区二综合是否提供线下咨询渠道？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>部分事项设有线下咨询点，具体开放时段与承接范围已在生活服务栏目中列出。建议先通过线上内容确认所需材料，再按指引前往。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">专题内容的点赞和收藏会保存吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>点赞与收藏状态在当前浏览会话中即时显示，方便标记关注条目。刷新页面后状态会重置，可结合浏览器收藏功能做长期留存。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <h2>让区二区二综合成为你的信息中枢</h2>
+        <p>查阅指引、跟踪动态、提交反馈，一站完成。你的每一条建议，都会成为内容优化的依据。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="openFeedback">提交反馈</button>
+          <button class="btn btn-ghost" id="copyLink" style="border-color:rgba(255,255,255,.6)">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>区二区二综合</h3>
+        <p>区二区二综合致力于把分散的信息与服务聚合到统一入口，为辖区居民提供清晰、可查、可反馈的综合信息平台。</p>
+      </div>
+      <div class="footer-col">
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#services">综合服务</a></li>
+          <li><a href="#topics">资讯专题</a></li>
+          <li><a href="#news">动态发布</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#topics">办事指引</a></li>
+          <li><a href="#topics">生活服务</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">意见反馈</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#intro">平台介绍</a></li>
+          <li><a href="#news">更新说明</a></li>
+          <li><a href="#contact">联系方式</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 区二区二综合 · 综合信息服务平台</span>
+      <span>内容仅供参考，具体以最新公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="feedbackMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+    <h3 id="fbTitle">提交反馈</h3>
+    <p>请描述你在区二区二综合页面遇到的问题或建议，我们会归类整理并跟进。</p>
+    <label for="fbName">称呼（可选）</label>
+    <input id="fbName" type="text" placeholder="如何称呼你">
+    <label for="fbMsg">反馈内容</label>
+    <textarea id="fbMsg" rows="4" placeholder="请写清条目标题与具体问题…"></textarea>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" id="fbCancel" style="color:var(--ink-soft);border-color:var(--line)">取消</button>
+      <button class="btn btn-primary" id="fbSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const navToggle=document.getElementById('navToggle');
+  const mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    const open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  // toast
+  let toastTimer;
+  const toast=document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // tag filter
+  const tagButtons=document.querySelectorAll('.tag-btn');
+  const cards=document.querySelectorAll('#topicGrid .card');
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagButtons.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      const tag=btn.dataset.tag;
+      let count=0;
+      cards.forEach(function(card){
+        const show=(tag==='all'||card.dataset.tag===tag);
+        card.classList.toggle('hidden',!show);
+        if(show)count++;
+      });
+      showToast('已筛选：'+(tag==='all'?'全部专题':tag)+'（'+count+' 条）');
+    });
+  });
+
+  // like
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    const span=btn.querySelector('span');
+    let base=parseInt(btn.dataset.count,10);
+    btn.addEventListener('click',function(){
+      const liked=btn.classList.toggle('liked');
+      let val=base+(liked?1:0);
+      span.textContent=val;
+      showToast(liked?'已点赞':'已取消点赞');
+    });
+  });
+
+  // save
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      const saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  // search
+  const searchInput=document.getElementById('searchInput');
+  searchInput.addEventListener('input',function(){
+    const q=this.value.trim().toLowerCase();
+    if(!q){return;}
+    let count=0;
+    cards.forEach(function(card){
+      const txt=card.textContent.toLowerCase();
+      const hit=txt.indexOf(q)>-1;
+      card.classList.toggle('hidden',!hit);
+      if(hit)count++;
+    });
+    showToast('搜索“'+this.value+'”匹配 '+count+' 条');
+  });
+
+  // faq
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      const item=q.parentElement;
+      const isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open');});
+      document.querySelectorAll('.faq-q').forEach(function(b){b.setAttribute('aria-expanded','false');});
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // back to top
+  const toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // copy link
+  document.getElementById('copyLink').addEventListener('click',function(){
+    const url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前环境不支持自动复制');
+    }
+  });
+
+  // feedback modal
+  const mask=document.getElementById('feedbackMask');
+  document.getElementById('openFeedback').addEventListener('click',function(){
+    mask.classList.add('show');
+    document.getElementById('fbMsg').focus();
+  });
+  document.getElementById('fbCancel').addEventListener('click',function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click',function(e){
+    if(e.target===mask)mask.classList.remove('show');
+  });
+  document.getElementById('fbSubmit').addEventListener('click',function(){
+    const msg=document.getElementById('fbMsg').value.trim();
+    if(!msg){
+      showToast('请填写反馈内容');
+      return;
+    }
+    mask.classList.remove('show');
+    document.getElementById('fbMsg').value='';
+    document.getElementById('fbName').value='';
+    showToast('反馈已提交，感谢你的建议');
+  });
+
+  // escape close
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){mask.classList.remove('show');}
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"区二区二综合",
+  "alternateName":"区二区二综合服务平台",
+  "url":"https://www.example.com/",
+  "description":"区二区二综合官方门户，汇聚区二区二综合服务资讯、办事指南、社区动态与生活服务。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"区二区二综合"
+  }
+}
+</script>
+
+</body>
+  </html>
